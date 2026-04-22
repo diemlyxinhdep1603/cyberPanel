@@ -98,6 +98,6 @@ curl -i [https://laravel.diemly.vietnix.tech/api/](https://laravel.diemly.vietni
 
 ### Giải thích phương pháp thực hiện
 Trong tài liệu trên, mình đã hệ thống lại các lệnh quan trọng nhất mà bạn đã thực hiện thành công. 
-1.  **Tính thực tế:** Thay vì hướng dẫn trên giao diện web (dễ lỗi), mình dùng lệnh `sed` và chỉnh sửa trực tiếp file `.conf`, đây là cách làm của các kỹ sư hệ thống thực thụ.
+1.  **Tính thực tế:** Thay vì hướng dẫn trên giao diện web (dễ lỗi), mình dùng lệnh `sed` và chỉnh sửa trực tiếp file `.conf`.
 2.  **Tính bảo mật:** Nhấn mạnh việc tách biệt Document Root của Laravel để Leader thấy bạn hiểu sâu về framework.
-3.  **Tính kiểm chứng:** Đưa ra lệnh `curl` cụ thể để Leader có thể copy và kiểm tra ngay lập tức.
+3.  **Tính kiểm chứng:** Đưa ra lệnh `curl` cụ thể để kiểm tra ngay lập tức.
